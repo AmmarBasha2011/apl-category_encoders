@@ -1,0 +1,20 @@
+{
+  "name": "category_encoders",
+  "package": "category-encoders",
+  "version": "1.0.0",
+  "title": "مكتبة category_encoders — ترميز المتغيرات الفئوية للغة APL",
+  "description": "ترميز المتغيرات الفئوية. كلمات عربية للغة APL تلف حزمة category_encoders.",
+  "entry": "category_encoders_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "category-encoders"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "category_encoders"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-category_encoders"
+}
