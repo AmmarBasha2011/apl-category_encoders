@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة category_encoders للغة APL
 
 ترميز المتغيرات الفئوية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `category_encoders`.
